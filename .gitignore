@@ -1,0 +1,8 @@
+*.class
+rental_data.ser
+rental_data.ser.tmp
+rental_data.ser.corrupt.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
